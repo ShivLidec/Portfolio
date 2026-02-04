@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --bg: #f5f1eb;
+  --bg-muted: #ebe4db;
+  --card: #ffffff;
+  --ink: #171717;
+  --ink-soft: #4e4e4e;
+  --accent: #0f6b5f;
+  --accent-2: #d9a55b;
+  --accent-3: #2d4ea1;
+  --border: rgba(23, 23, 23, 0.12);
+  --shadow: 0 30px 70px rgba(15, 23, 42, 0.12);
+  --glow: 0 0 0 1px rgba(255, 255, 255, 0.4), 0 25px 80px rgba(15, 23, 42, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Source Sans 3', 'Helvetica Neue', sans-serif;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(255, 250, 242, 0.95) 0%, rgba(246, 240, 232, 0.9) 40%, rgba(239, 230, 218, 0.9) 100%),
+    linear-gradient(135deg, rgba(217, 165, 91, 0.08), rgba(45, 78, 161, 0.08)),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.4) 0,
+      rgba(255, 255, 255, 0.4) 2px,
+      transparent 2px,
+      transparent 10px
+    );
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+main {
+  display: block;
+}
+
+#root {
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
